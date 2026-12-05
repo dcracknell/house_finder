@@ -1,23 +1,22 @@
 Note: config/profile.json still has placeholder values. Run `house-finder ui` to set your real search criteria.
 
 === RENT ===
-16:08:00 INFO    house_finder.search.areas: areas: resolved 'Bristol Temple Meads' to REGION^24111 (Temple Meads, Bristol)
-16:08:06 INFO    house_finder.adapters.rightmove: rightmove: Bristol Temple Meads - 120 listings for rent
-16:08:07 INFO    house_finder.pipeline.normalise: normalise: recovered 112 full postcodes from coordinates (of 112 missing)
+22:35:22 INFO    house_finder.search.areas: areas: resolved 'Bristol Temple Meads' to REGION^24111 (Temple Meads, Bristol)
+22:35:28 INFO    house_finder.adapters.rightmove: rightmove: Bristol Temple Meads - 120 listings for rent
+22:35:29 INFO    house_finder.pipeline.normalise: normalise: recovered 112 full postcodes from coordinates (of 112 missing)
   fetched 115 listings
-16:08:07 INFO    house_finder.pipeline.filter: filter: dropped 35/115 (listed_too_long_ago: 34, too_few_bathrooms: 1)
+22:35:29 INFO    house_finder.pipeline.filter: filter: dropped 35/115 (listed_too_long_ago: 34, too_few_bathrooms: 1)
   80 passed your filters
-16:08:07 INFO    house_finder.enrichment: enrichment: 3 sources active (crime, flood, land_registry) for 60 properties
-16:10:01 INFO    house_finder.enrichment: enrichment: added data to 60 properties
-16:10:01 WARNING house_finder.pipeline.rank: rank: ANTHROPIC_API_KEY not set - falling back to keyword-only scores for 80 listings
+22:35:29 INFO    house_finder.enrichment: enrichment: 3 sources active (crime, flood, land_registry) for 60 properties
+22:35:39 INFO    house_finder.enrichment: enrichment: added data to 60 properties
+22:35:39 WARNING house_finder.pipeline.rank: rank: ANTHROPIC_API_KEY not set - falling back to keyword-only scores for 80 listings
   scored 80 new or changed listings
-16:10:01 INFO    house_finder.pipeline.dedup: dedup: 0 new, 80 updated
-16:10:01 INFO    house_finder.pipeline.dedup: dedup: marked 4 listings withdrawn (not seen in 21 days)
-16:10:01 INFO    house_finder.output.workbook_export: export: For Sale sheet - 0 properties
-16:10:01 INFO    house_finder.output.workbook_export: export: To Rent sheet - 179 properties
-16:10:01 INFO    house_finder.output.workbook_export: export: wrote 179 properties to /home/runner/work/house_finder/house_finder/data/houses.xlsx
-16:10:01 INFO    house_finder.output.dashboard: dashboard: wrote /home/runner/work/house_finder/house_finder/data/dashboard.html (179 properties, 179 on the map)
-16:10:01 INFO    house_finder.output.email_digest: email: mode is 'passive', not sending (set mode: active to enable)
+22:35:39 INFO    house_finder.pipeline.dedup: dedup: 0 new, 80 updated
+22:35:39 INFO    house_finder.output.workbook_export: export: For Sale sheet - 0 properties
+22:35:39 INFO    house_finder.output.workbook_export: export: To Rent sheet - 179 properties
+22:35:39 INFO    house_finder.output.workbook_export: export: wrote 179 properties to /home/runner/work/house_finder/house_finder/data/houses.xlsx
+22:35:39 INFO    house_finder.output.dashboard: dashboard: wrote /home/runner/work/house_finder/house_finder/data/dashboard.html (179 properties, 179 on the map)
+22:35:39 INFO    house_finder.output.email_digest: email: mode is 'passive', not sending (set mode: active to enable)
 
 Done. 0 new, 80 tracked.
   workbook:  /home/runner/work/house_finder/house_finder/data/houses.xlsx
